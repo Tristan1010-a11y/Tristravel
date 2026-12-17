@@ -372,5 +372,13 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background-image:radial
 <script>
 (function(){var n=0,t;var r=document.getElementById('jakarta-row');if(!r)return;r.addEventListener('click',function(){n++;clearTimeout(t);t=setTimeout(function(){n=0},1500);if(n>=5){n=0;document.getElementById('egg').style.display='flex';}});})();
 </script>
+
+<style>
+.plane{position:fixed;top:12vh;left:-60px;z-index:0;font-size:28px;opacity:.85;pointer-events:none;animation:fly 18s linear infinite;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
+.plane::after{content:"";position:absolute;right:34px;top:50%;width:120px;border-top:2px dashed rgba(255,255,255,.45)}
+@keyframes fly{0%{transform:translate(0,0) rotate(8deg)}25%{transform:translate(28vw,-4vh) rotate(-4deg)}50%{transform:translate(55vw,3vh) rotate(6deg)}75%{transform:translate(82vw,-3vh) rotate(-3deg)}100%{transform:translate(115vw,0) rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){.plane{animation:none;display:none}}
+</style>
+<div class="plane" aria-hidden="true">✈️</div>
 </body>
 </html>
