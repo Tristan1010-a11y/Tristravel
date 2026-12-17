@@ -113,13 +113,6 @@
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 
-<style>
-body::before{content:"";position:fixed;inset:-40%;z-index:-2;background:radial-gradient(circle at 20% 30%,rgba(56,130,246,.18),transparent 35%),radial-gradient(circle at 80% 20%,rgba(236,72,153,.12),transparent 35%),radial-gradient(circle at 60% 85%,rgba(16,185,129,.12),transparent 40%);animation:bgFloat 22s ease-in-out infinite alternate;pointer-events:none}
-body::after{content:"";position:fixed;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px);background-size:90px 90px;opacity:.12;animation:stars 60s linear infinite;pointer-events:none}
-@keyframes bgFloat{from{transform:translate(-2%,-2%) rotate(0deg)}to{transform:translate(2%,2%) rotate(4deg)}}
-@keyframes stars{from{background-position:0 0}to{background-position:180px 360px}}
-@media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
-</style>
 </head>
 <body>
 
@@ -373,12 +366,5 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;background-image:radial
 (function(){var n=0,t;var r=document.getElementById('jakarta-row');if(!r)return;r.addEventListener('click',function(){n++;clearTimeout(t);t=setTimeout(function(){n=0},1500);if(n>=5){n=0;document.getElementById('egg').style.display='flex';}});})();
 </script>
 
-<style>
-.plane{position:fixed;top:12vh;left:-60px;z-index:0;font-size:28px;opacity:.85;pointer-events:none;animation:fly 18s linear infinite;filter:drop-shadow(0 4px 10px rgba(0,0,0,.4))}
-.plane::after{content:"";position:absolute;right:34px;top:50%;width:120px;border-top:2px dashed rgba(255,255,255,.45)}
-@keyframes fly{0%{transform:translate(0,0) rotate(8deg)}25%{transform:translate(28vw,-4vh) rotate(-4deg)}50%{transform:translate(55vw,3vh) rotate(6deg)}75%{transform:translate(82vw,-3vh) rotate(-3deg)}100%{transform:translate(115vw,0) rotate(5deg)}}
-@media (prefers-reduced-motion:reduce){.plane{animation:none;display:none}}
-</style>
-<div class="plane" aria-hidden="true">✈️</div>
 </body>
 </html>
