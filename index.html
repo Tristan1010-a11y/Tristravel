@@ -357,18 +357,6 @@
     box.querySelector("span").textContent = "期待下一趟旅程";
   }
 
-  // 地區篩選
-  var buttons = document.querySelectorAll(".filters button");
-  buttons.forEach(function(btn){
-    btn.addEventListener("click", function(){
-      buttons.forEach(function(b){ b.setAttribute("aria-pressed","false"); });
-      btn.setAttribute("aria-pressed","true");
-      var f = btn.getAttribute("data-filter");
-      document.querySelectorAll(".trip").forEach(function(card){
-        card.hidden = !(f === "all" || card.getAttribute("data-region") === f);
-      });
-    });
-  });
 </script>
 </body>
 </html>
