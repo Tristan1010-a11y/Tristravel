@@ -112,6 +112,14 @@
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
+
+<style>
+body::before{content:"";position:fixed;inset:-40%;z-index:-2;background:radial-gradient(circle at 20% 30%,rgba(56,130,246,.18),transparent 35%),radial-gradient(circle at 80% 20%,rgba(236,72,153,.12),transparent 35%),radial-gradient(circle at 60% 85%,rgba(16,185,129,.12),transparent 40%);animation:bgFloat 22s ease-in-out infinite alternate;pointer-events:none}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px);background-size:90px 90px;opacity:.12;animation:stars 60s linear infinite;pointer-events:none}
+@keyframes bgFloat{from{transform:translate(-2%,-2%) rotate(0deg)}to{transform:translate(2%,2%) rotate(4deg)}}
+@keyframes stars{from{background-position:0 0}to{background-position:180px 360px}}
+@media (prefers-reduced-motion:reduce){body::before,body::after{animation:none}}
+</style>
 </head>
 <body>
 
