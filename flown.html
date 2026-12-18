@@ -1,0 +1,34 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tristravel・已飛歷程</title><meta property="og:title" content="Tristravel 已飛歷程"><meta property="og:description" content="2026 已完成飛行紀錄">
+<style>*{box-sizing:border-box}body{margin:0;background:#101318;color:#eef1f6;font-family:-apple-system,"PingFang TC","Noto Sans TC",sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:28px 18px 48px}a{color:#9ecbff;text-decoration:none}
+h1{font-size:34px;margin:10px 0 4px}.sub{opacity:.75;margin-bottom:20px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 24px}
+.stats div{background:linear-gradient(145deg,#1c2433,#161c28);border:1px solid #2b364a;border-radius:16px;padding:16px;text-align:center}
+.stats b{display:block;font-size:24px;color:#ffd479}.stats span{font-size:13px;opacity:.75}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:linear-gradient(160deg,#1a2230,#141a26);border:1px solid #2b364a;border-radius:18px;padding:18px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.card .date{font-size:13px;color:#9ecbff;letter-spacing:.04em}.card h2{margin:6px 0 10px;font-size:24px}
+.flight{background:rgba(255,255,255,.05);border-radius:12px;padding:10px 12px;margin:8px 0;font-size:14px;line-height:1.5}
+.badge{display:inline-block;background:#23402f;color:#8fe3ae;border-radius:999px;padding:3px 10px;font-size:12px;margin-top:8px}
+@media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}h1{font-size:28px}}
+</style></head><body><div class="wrap">
+<a href="./">← 回 Tristravel 首頁</a>
+<h1>✈️ 已飛歷程</h1><div class="sub">2026 已完成飛行・航班資訊都在這裡</div>
+<div class="stats"><div><b>11</b><span>趟旅程</span></div><div><b>22</b><span>段航班</span></div><div><b>約 4 萬</b><span>公里</span></div><div><b>9</b><span>個城市</span></div></div>
+<div class="grid" id="grid"></div>
+</div><script>
+var trips=[
+["2026/01/09 – 01/11","大阪","CI156 台北 → 大阪","CI173 大阪 → 台北"],
+["2026/02/27 – 03/01","馬尼拉","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北"],
+["2026/03/21 – 03/22","宿霧","CI705 台北 → 宿霧","CI706 宿霧 → 台北"],
+["2026/04/11 – 04/15","曼谷","BR201 台北 → 曼谷","BR202 曼谷 → 台北"],
+["2026/06/19 – 06/21","高松","CI278 台北 → 高松","CI179 高松 → 台北"],
+["2026/07/03 – 07/05","釜山","CI188 台北 → 釜山","CI187 釜山 → 台北"],
+["2026/08/06 – 08/09","東京","CI100 台北 → 東京","CI105 東京 → 台北"],
+["2026/08/29 – 08/30","澳門","JX201 台北 → 澳門","JX206 澳門 → 台北"],
+["2026/09/25 – 09/28","雅加達","CI761 台北 → 雅加達","CI762 雅加達 → 台北"],
+["2026/10/09 – 10/11","東京","CI106 台北 → 東京","CI105 東京 → 台北"],
+["2026/10/24 – 10/26","馬尼拉","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北"]];
+document.getElementById('grid').innerHTML=trips.map(function(t){return '<div class="card"><div class="date">'+t[0]+'</div><h2>'+t[1]+'</h2><div class="flight">🛫 '+t[2]+'</div><div class="flight">🛬 '+t[3]+'</div><span class="badge">✓ 已完成飛行</span></div>'}).join('');
+</script></body></html>
