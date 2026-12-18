@@ -19,8 +19,8 @@ h1{font-size:34px;margin:10px 0 4px}.sub{opacity:.75;margin-bottom:20px}
 <div class="grid" id="grid"></div>
 </div><script>
 var trips=[
-["2026/01/09 – 01/11","大阪","CI156 台北 → 大阪","CI173 大阪 → 台北"],
-["2026/02/27 – 03/01","馬尼拉","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北"],
+["2026/01/09 – 01/11","大阪","CI156 台北 → 大阪","CI173 大阪 → 台北","VIA INN SHINSAIBASHI"],
+["2026/02/27 – 03/01","馬尼拉","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北","Lanson Place Mall of Asia Manila"],
 ["2026/03/21 – 03/22","宿霧","CI705 台北 → 宿霧","CI706 宿霧 → 台北"],
 ["2026/04/11 – 04/15","曼谷","BR201 台北 → 曼谷","BR202 曼谷 → 台北"],
 ["2026/06/19 – 06/21","高松","CI278 台北 → 高松","CI179 高松 → 台北"],
@@ -30,5 +30,5 @@ var trips=[
 ["2026/09/25 – 09/28","雅加達","CI761 台北 → 雅加達","CI762 雅加達 → 台北","Hotel Indonesia Kempinski Jakarta ＋ Grand Hyatt Jakarta"],
 ["2026/10/09 – 10/11","東京","CI106 台北 → 東京","CI105 東京 → 台北","Nishitetsu Inn Nihonbashi"],
 ["2026/10/24 – 10/26","馬尼拉","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北","Lanson Place Mall of Asia Manila"]];
-document.getElementById('grid').innerHTML=trips.map(function(t){return '<div class="card"><div class="date">'+t[0]+'</div><h2>'+t[1]+'</h2><div class="flight">🛫 '+t[2]+'</div><div class="flight">🛬 '+t[3]+'</div><span class="badge">✓ 已完成飛行</span></div>'}).join('');
+document.getElementById('grid').innerHTML=trips.map(function(t){return '<div class="card"><div class="date">'+t[0]+'</div><h2>'+t[1]+'</h2><div class="flight">🛫 '+t[2]+'</div><div class="flight">🛬 '+t[3]+'</div>'+(t[4]?'<div class="flight">🏨 '+t[4]+'</div>':'')+'<span class="badge">✓ 已完成飛行</span></div>'}).join('');
 </script></body></html>
