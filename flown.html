@@ -19,16 +19,16 @@ h1{font-size:34px;margin:10px 0 4px}.sub{opacity:.75;margin-bottom:20px}
 <div class="grid" id="grid"></div>
 </div><script>
 var trips=[
-["2026/01/09 – 01/11","大阪","CI156 台北 → 大阪","CI173 大阪 → 台北","VIA INN SHINSAIBASHI"],
-["2026/02/27 – 03/01","馬尼拉","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北","Lanson Place Mall of Asia Manila（GHA）"],
-["2026/03/21 – 03/22","宿霧","CI705 台北 → 宿霧","CI706 宿霧 → 台北","Marco Polo Plaza Cebu（GHA）"],
-["2026/04/11 – 04/15","曼谷","BR201 台北 → 曼谷","BR202 曼谷 → 台北","Amara Bangkok Hotel"],
-["2026/06/19 – 06/21","高松","CI278 台北 → 高松","CI179 高松 → 台北","琴參閣（第一晚）＋ 東橫INN（第二晚）"],
-["2026/07/03 – 07/05","釜山","CI188 台北 → 釜山","CI187 釜山 → 台北","Avani Central Busan Hotel（GHA）"],
-["2026/08/06 – 08/09","東京","CI100 台北 → 東京","CI105 東京 → 台北","APA Hotel Asakusa Tawaramachi Ekimae"],
-["2026/08/29 – 08/30","澳門","JX201 台北 → 澳門","JX206 澳門 → 台北","澳門安達仕酒店 Andaz Macau"],
-["2026/09/25 – 09/28","雅加達","CI761 台北 → 雅加達","CI762 雅加達 → 台北","Hotel Indonesia Kempinski Jakarta（GHA）＋ Grand Hyatt Jakarta"],
-["2026/10/09 – 10/11","東京","CI106 台北 → 東京","CI105 東京 → 台北","Nishitetsu Inn Nihonbashi"],
-["2026/10/24 – 10/26","馬尼拉","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北","Lanson Place Mall of Asia Manila（GHA）"]];
+["2026/01/09 – 01/11","下次再讓金閣寺下雪","CI156 台北 → 大阪","CI173 大阪 → 台北","VIA INN SHINSAIBASHI"],
+["2026/02/27 – 03/01","馬尼拉提款小旅行","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北","Lanson Place Mall of Asia Manila（GHA）"],
+["2026/03/21 – 03/22","宿霧潛水快閃","CI705 台北 → 宿霧","CI706 宿霧 → 台北","Marco Polo Plaza Cebu（GHA）"],
+["2026/04/11 – 04/15","曼谷潑水","BR201 台北 → 曼谷","BR202 曼谷 → 台北","Amara Bangkok Hotel"],
+["2026/06/19 – 06/21","右轉去高松","CI278 台北 → 高松","CI179 高松 → 台北","琴參閣（第一晚）＋ 東橫INN（第二晚）"],
+["2026/07/03 – 07/05","釜山生日之旅","CI188 台北 → 釜山","CI187 釜山 → 台北","Avani Central Busan Hotel（GHA）"],
+["2026/08/06 – 08/09","去東京找寶可夢","CI100 台北 → 東京","CI105 東京 → 台北","APA Hotel Asakusa Tawaramachi Ekimae"],
+["2026/08/29 – 08/30","澳門請我去玩","JX201 台北 → 澳門","JX206 澳門 → 台北","澳門安達仕酒店 Andaz Macau"],
+["2026/09/25 – 09/28","雅加達圓環之旅","CI761 台北 → 雅加達","CI762 雅加達 → 台北","Hotel Indonesia Kempinski Jakarta（GHA）＋ Grand Hyatt Jakarta"],
+["2026/10/09 – 10/11","東京清酒之旅","CI106 台北 → 東京","CI105 東京 → 台北","Nishitetsu Inn Nihonbashi"],
+["2026/10/24 – 10/26","跟颱風打架","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北","Lanson Place Mall of Asia Manila（GHA）"]];
 document.getElementById('grid').innerHTML=trips.map(function(t){return '<div class="card"><div class="date">'+t[0]+'</div><h2>'+t[1]+'</h2><div class="flight">🛫 '+t[2]+'</div><div class="flight">🛬 '+t[3]+'</div>'+(t[4]?'<div class="flight">🏨 <a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t[4].replace(/（GHA）|（第一晚）|（第二晚）|＋/g,' '))+'" target="_blank" rel="noopener" style="color:#7fd4ff;text-decoration:none">'+t[4]+' 📍</a></div>':'')+'<span class="badge">✓ 已完成飛行</span></div>'}).join('');
 </script></body></html>
