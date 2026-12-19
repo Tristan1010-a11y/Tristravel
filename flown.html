@@ -30,5 +30,5 @@ var trips=[
 ["2026/09/25 – 09/28","雅加達圓環之旅","CI761 台北 → 雅加達","CI762 雅加達 → 台北","Hotel Indonesia Kempinski Jakarta（GHA）＋ Grand Hyatt Jakarta"],
 ["2026/10/09 – 10/11","東京清酒之旅","CI106 台北 → 東京","CI105 東京 → 台北","Nishitetsu Inn Nihonbashi"],
 ["2026/10/24 – 10/26","跟颱風打架","CI701 台北 → 馬尼拉","CI704 馬尼拉 → 台北","Lanson Place Mall of Asia Manila（GHA）"]];
-document.getElementById('grid').innerHTML=trips.map(function(t){return '<div class="card"><div class="date">'+t[0]+'</div><h2>'+t[1]+'</h2><div class="flight">🛫 '+t[2]+'</div><div class="flight">🛬 '+t[3]+'</div>'+(t[4]?'<div class="flight">🏨 <a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t[4].replace(/（GHA）|（第一晚）|（第二晚）|＋/g,' '))+'" target="_blank" rel="noopener" style="color:#7fd4ff;text-decoration:none">'+t[4]+' 📍</a></div>':'')+'<span class="badge">✓ 已完成飛行</span></div>'}).join('');
+document.getElementById('grid').innerHTML=trips.map(function(t){return '<div class="card"><div class="date">'+t[0]+'</div><h2>'+t[1]+'</h2><div class="flight">🛫 '+t[2]+'</div><div class="flight">🛬 '+t[3]+'</div>'+(t[4]?'<div class="flight">🏨 <a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(t[4].replace(/（GHA）|（第一晚）|（第二晚）|＋/g,' '))+'" target="_blank" rel="noopener" style="color:#7fd4ff;text-decoration:none">'+t[4]+' 📍</a></div>':'')+'</div>'}).join('');
 </script></body></html>
